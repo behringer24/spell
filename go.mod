@@ -1,6 +1,6 @@
 module github.com/behringer24/spell
 
-go 1.23.2
+go 1.25.0
 
 require (
 	github.com/behringer24/argumentative v1.0.2
@@ -11,5 +11,5 @@ require (
 require (
 	github.com/behringer24/mobi v0.9.0 // indirect
 	github.com/gofrs/uuid v4.4.0+incompatible // indirect
-	golang.org/x/text v0.21.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
